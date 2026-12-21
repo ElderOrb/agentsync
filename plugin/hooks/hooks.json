@@ -1,0 +1,17 @@
+{
+  "description": "Start the claude-control relay daemon when a session starts",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/relayd.mjs\" ensure",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

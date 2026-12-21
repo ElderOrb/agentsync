@@ -1,0 +1,8 @@
+{
+  "name": "agentsync",
+  "version": "0.1.0",
+  "description": "Native cross-machine peer messaging for Claude Code sessions over a Syncthing transport.",
+  "author": { "name": "ElderOrb" },
+  "license": "MIT",
+  "keywords": ["peers", "messaging", "syncthing", "multi-machine", "agents"]
+}

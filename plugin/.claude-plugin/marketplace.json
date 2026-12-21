@@ -1,0 +1,11 @@
+{
+  "name": "agentsync-local",
+  "owner": { "name": "ElderOrb" },
+  "plugins": [
+    {
+      "name": "agentsync",
+      "source": "./",
+      "description": "Cross-machine peer messaging for Claude Code over a Syncthing transport."
+    }
+  ]
+}
